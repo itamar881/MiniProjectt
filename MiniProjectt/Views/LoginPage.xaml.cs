@@ -1,10 +1,9 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Text;
+namespace MiniProjectt.Views;
 
-namespace MiniProjectt.Views
+public partial class LoginPage : ContentPage
 {
-    internal class LoginPage
-    {
-    }
+	public LoginPage()
+	{
+		InitializeComponent();
+	}
 }
